@@ -1,0 +1,36 @@
+.color1 {
+    background: linear-gradient(125.07deg, rgba(99, 46, 227, 1), rgba(159, 98, 242, 1) 100%);
+}
+
+.color2 {
+    background: linear-gradient(90deg, rgba(84, 207, 103.68001556396484, 1), rgba(0, 130, 122.20001220703125, 1) 100%);
+}
+
+.common {
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.common p {
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.commonCount {
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: -2%;
+    text-align: center;
+}
